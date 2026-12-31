@@ -17,7 +17,8 @@ Indie developer & founder of **[OnceBench / XUXING](https://oncebench.com/)** �
 - **English (Online Stamp Maker & Local PDF Stamper)**: [https://seal.oncebench.com/en](https://seal.oncebench.com/en) — [APPROVED / PAID Dynamic Stamps](https://seal.oncebench.com/en/templates/dynamic-approval-stamp) · [Company Seal Maker](https://seal.oncebench.com/en/templates/company-seal) · [US LLC Seal Maker](https://seal.oncebench.com/en/llc-seal)
 - **繁體中文（台灣公司大小章 & 香港印章）**: [https://seal.oncebench.com/zh-tw](https://seal.oncebench.com/zh-tw) — [台灣公司大小章](https://seal.oncebench.com/zh-tw/templates/taiwan-company-seal) · [香港 Company Chop](https://seal.oncebench.com/zh-tw/templates/hong-kong-company-chop)
 - **日本語（無料電子印鑑作成・PDF 押印）**: [https://seal.oncebench.com/ja](https://seal.oncebench.com/ja) — [認印・丸印](https://seal.oncebench.com/ja/templates/mitomein) · [会社角印](https://seal.oncebench.com/ja/templates/kakuin) · [令和日付印](https://seal.oncebench.com/ja/templates/date-stamp)
-- **Open-Source Repos**: [easy-seal-opensource (Web + MCP)](https://github.com/youyinian288/easy-seal-opensource) · [EasySeal-ios-opensource (SwiftUI + PDFKit)](https://github.com/youyinian288/EasySeal-ios-opensource) · [App Store](https://apps.apple.com/app/id1539241240)
+- **iOS / iPadOS / Mac (7 Storefronts)**: [US](https://apps.apple.com/us/app/id1539241240) · [JP](https://apps.apple.com/jp/app/id1539241240) · [CN](https://apps.apple.com/cn/app/id1539241240) · [TW](https://apps.apple.com/tw/app/id1539241240) · [DE](https://apps.apple.com/de/app/id1539241240) · [FR](https://apps.apple.com/fr/app/id1539241240) · [KR](https://apps.apple.com/kr/app/id1539241240)
+- **Open-Source Repos**: [easy-seal-opensource (Web + MCP + Extension)](https://github.com/youyinian288/easy-seal-opensource) · [EasySeal-ios-opensource (SwiftUI + PDFKit)](https://github.com/youyinian288/EasySeal-ios-opensource) · [App Store](https://apps.apple.com/app/id1539241240)
 
 ---
 
@@ -29,3 +30,4 @@ Indie developer & founder of **[OnceBench / XUXING](https://oncebench.com/)** �
 | **EasyResume** | Free watermark-free ATS resume builder & PDF parser (Web + iOS) | [cv.oncebench.com](https://cv.oncebench.com/) |
 | **OnceBench Craft** | Free quilting, crochet & cross-stitch calculators with live SVG & PDF charts | [craft.oncebench.com](https://craft.oncebench.com/) |
 | **RetroSave** | Browser-local retro game save converter (NDS, GBA, PS1, GameCube, Delta, RetroArch) | [saves.oncebench.com](https://saves.oncebench.com/) |
+| **OnceBench Engineering Blog** | Technical deep dives on local-first PDF geometry, Canvas/SVG/DXF engines & MCP tooling | [oncebench.hashnode.dev](https://oncebench.hashnode.dev/) |
